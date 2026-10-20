@@ -185,3 +185,5 @@ Turning separate experiments into coherent public flagships with reproducible de
   Design note: keep the profile visual and sparse. Project details belong in
   repositories; this page is the map, not the archive.
 -->
+
+[Repository and maintenance guide](docs/DOCUMENTATION_INDEX.md)
